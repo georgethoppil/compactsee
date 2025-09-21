@@ -32,7 +32,7 @@ pub fn App() -> impl IntoView {
 
     view! {
         // injects a stylesheet into the document <head>
-        // id=leptos means cargo-leptos will hot-reload this stylesheet
+        // id=leptos means cargo-leptos will hot-reload this stylesheet 2
         <Stylesheet id="leptos" href="/pkg/compactsee.css"/>
 
         // sets the document title
